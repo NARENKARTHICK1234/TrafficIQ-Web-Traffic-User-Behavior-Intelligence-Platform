@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { Sidebar } from '../components/common/Sidebar';
 import { Navbar } from '../components/common/Navbar';
-import { DashboardBackground } from '../backgrounds/DashboardBackground';
+import { PageBackground, BackgroundVariant } from '../components/backgrounds/PageBackgrounds';
 import { useAnalytics } from '../context/AnalyticsContext';
 import { Calendar, Filter, X } from 'lucide-react';
 
@@ -12,11 +12,11 @@ export const DashboardLayout: React.FC = () => {
   const { filters, updateFilter, resetFilters } = useAnalytics();
 
   // Determine background variant based on current route
-  const getVariant = () => {
+  const getVariant = (): BackgroundVariant => {
     const path = location.pathname.replace('/', '');
     if (!path || path === 'dashboard') return 'overview';
     if (['traffic', 'behavior', 'journeys', 'funnel', 'sources', 'devices', 'geography', 'heatmap', 'pages', 'insights', 'dataset', 'reports', 'settings'].includes(path)) {
-      return path as any;
+      return path as BackgroundVariant;
     }
     return 'overview';
   };
@@ -27,7 +27,7 @@ export const DashboardLayout: React.FC = () => {
 
   return (
     <div className="min-h-screen relative flex">
-      <DashboardBackground variant={getVariant()} />
+      <PageBackground variant={getVariant()} />
       <Sidebar collapsed={sidebarCollapsed} setCollapsed={setSidebarCollapsed} />
       <Navbar sidebarCollapsed={sidebarCollapsed} />
 

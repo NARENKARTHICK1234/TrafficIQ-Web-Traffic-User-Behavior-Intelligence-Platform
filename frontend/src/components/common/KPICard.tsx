@@ -30,7 +30,7 @@ export const KPICard: React.FC<Props> = ({ data, icon }) => {
     .join(' ');
 
   return (
-    <div className="p-5 rounded-2xl glass-panel relative overflow-hidden group hover:border-white/20 transition-all duration-300">
+    <div className="p-5 rounded-2xl glass-panel relative overflow-hidden group hover:border-neon/40 hover:shadow-[0_0_25px_-5px_rgba(124,58,237,0.35)] transition-all duration-300">
       {/* Top Header */}
       <div className="flex items-center justify-between mb-3">
         <span className="text-xs font-medium text-slate-400 tracking-wide uppercase">

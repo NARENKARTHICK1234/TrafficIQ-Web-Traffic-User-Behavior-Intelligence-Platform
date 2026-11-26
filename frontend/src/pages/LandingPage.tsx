@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { HeroBackground } from '../backgrounds/HeroBackground';
+import { LandingGlobeBackground } from '../components/backgrounds/LandingGlobeBackground';
 import { api } from '../services/api';
 import {
   Zap,
@@ -49,7 +49,7 @@ export const LandingPage: React.FC = () => {
 
   return (
     <div className="relative min-h-screen text-slate-100 overflow-x-hidden">
-      <HeroBackground />
+      <LandingGlobeBackground />
 
       {/* Navigation Bar (Matching Blueprint 01) */}
       <nav className="fixed top-0 left-0 right-0 z-50 h-20 border-b border-white/10 glass-panel px-6 lg:px-16 flex items-center justify-between">

@@ -81,7 +81,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ collapsed, setCollapsed }) => 
               className={({ isActive }) =>
                 `flex items-center gap-3 px-3 py-2 rounded-xl text-xs font-medium transition-all group ${
                   isActive
-                    ? 'bg-neon/90 text-white shadow-glow-purple font-semibold'
+                    ? 'bg-gradient-to-r from-neon to-purple-600 text-white shadow-glow-purple font-semibold'
                     : 'text-slate-400 hover:text-white hover:bg-white/5'
                 } ${collapsed ? 'justify-center px-0' : ''}`
               }

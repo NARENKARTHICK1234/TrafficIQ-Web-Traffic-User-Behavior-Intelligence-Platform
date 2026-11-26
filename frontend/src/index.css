@@ -4,41 +4,59 @@
 
 @layer base {
   :root {
-    --bg-primary: #080F20;
-    --card-bg: rgba(19, 30, 53, 0.7);
+    --bg-primary: #050509;
+    --card-bg: rgba(11, 11, 22, 0.72);
     --border-color: rgba(255, 255, 255, 0.08);
   }
 
   .light {
     --bg-primary: #F8FAFC;
-    --card-bg: rgba(255, 255, 255, 0.85);
+    --card-bg: rgba(255, 255, 255, 0.88);
     --border-color: rgba(0, 0, 0, 0.08);
   }
 
   body {
     background-color: var(--bg-primary);
+    color: #F8FAFC;
     overflow-x: hidden;
   }
 }
 
 /* Glassmorphism custom classes */
 .glass-panel {
-  background: rgba(19, 30, 53, 0.65);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(11, 11, 22, 0.70);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
 }
 
 .light .glass-panel {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.88);
   border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
 }
 
 .glass-panel-glow {
-  background: rgba(19, 30, 53, 0.75);
-  backdrop-filter: blur(16px);
-  border: 1px solid rgba(139, 92, 246, 0.25);
-  box-shadow: 0 0 25px -5px rgba(139, 92, 246, 0.2);
+  background: rgba(11, 11, 22, 0.80);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(124, 58, 237, 0.35);
+  box-shadow: 0 0 35px -5px rgba(124, 58, 237, 0.25), 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+}
+
+.glow-border-purple {
+  border-color: rgba(124, 58, 237, 0.4);
+  box-shadow: 0 0 20px -3px rgba(124, 58, 237, 0.25);
+}
+
+.glow-border-cyan {
+  border-color: rgba(34, 211, 238, 0.4);
+  box-shadow: 0 0 20px -3px rgba(34, 211, 238, 0.25);
+}
+
+.glow-border-magenta {
+  border-color: rgba(217, 70, 239, 0.4);
+  box-shadow: 0 0 20px -3px rgba(217, 70, 239, 0.25);
 }
 
 /* Glowing text gradients */
